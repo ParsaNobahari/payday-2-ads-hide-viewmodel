@@ -1,0 +1,16 @@
+{
+    'name': 'ads',
+    'hooks': [
+        {
+            'hook_id': 'lib/units/beings/player/states/playerstandard',
+            'script_path': 'ads.lua'
+        }
+    ],
+    'keybinds': [
+        {
+            'keybind_id': 'ads_toggle',
+            'name': 'Toggle viewmodel-hiding in ADS',
+            'description': 'Toggles the mod that hides the viewmodel while aiming down sight'
+        }
+    ]
+}
